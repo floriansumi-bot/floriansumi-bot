@@ -1,17 +1,17 @@
-# Hi, I'm Florian 👋
+# Florian Sumi
 
-**Full-stack developer** and Social Sciences student at UNIL (Lausanne). I build web apps and AI-powered products — and I ship them: **8 live online**.
+Full-stack developer and Social Sciences student at UNIL (Lausanne). I build web apps and AI tools, and I ship them. Eight are live online:
 
-- 🧩 **[THE CONSTRUCT](https://floriansumi-bot.github.io/the-construct/)** — a browser code school teaching 6 languages, each running a real engine via **WebAssembly** (96 verified exercises)
-- 🪞 **[Guillermo](https://guillermo-opal.vercel.app/)** — a full-stack AI companion with a **Postgres + pgvector** memory system and autonomous background jobs
-- 📊 **[SheetGenie](https://sheetgenie.vercel.app)** — turns a spoken or typed request into a real, downloadable Excel workbook
-- 🎨 **[AdForge](https://adforge-gamma.vercel.app)** — a pipeline of 5 specialised AI agents that turns a brief into finished ad creatives
-- 🌀 **[HyperFractal](https://floriansumi-bot.github.io/hyperfractal/app.html)** — a single-file **WebGL / Web Audio** VJ tool for live shows
+- [THE CONSTRUCT](https://floriansumi-bot.github.io/the-construct/): a browser code school for six languages, each running a real engine via WebAssembly (96 exercises)
+- [Guillermo](https://guillermo-opal.vercel.app/): an AI companion with a Postgres + pgvector memory system and background jobs
+- [SheetGenie](https://sheetgenie.vercel.app): turns a spoken or typed request into a real Excel workbook
+- [AdForge](https://adforge-gamma.vercel.app): a five-agent pipeline that turns a brief into finished ad creatives
+- [HyperFractal](https://floriansumi-bot.github.io/hyperfractal/app.html): a single-file WebGL / Web Audio visualiser for live shows
 
-**Stack:** JavaScript · Python · Next.js · Node.js · React Native · WebAssembly · WebGL · pgvector · multi-agent AI
+Stack: JavaScript, Python, Next.js, Node.js, React Native, WebAssembly, WebGL, pgvector, multi-agent AI.
 
-I write production code with **AI as a multiplier, not a ghostwriter**. Coming from media research, I build for the people using the software — not just for other engineers.
+AI is part of how I build, the way any developer uses their tools. Coming from media research, I build for the people using the software, not only for other developers.
 
-🌍 Native French & English · Swiss & American · based in Neuchâtel  
-🔭 **Open to junior developer roles or internships** — Switzerland or remote  
-📫 **[Portfolio](https://floriansumi-bot.github.io/portfolio/)** · Florian.Sumi@gmail.com
+Native French and English, Swiss and American, based in Neuchâtel. Open to junior developer roles or internships, in Switzerland or remote.
+
+Portfolio: https://floriansumi-bot.github.io/portfolio/ · Florian.Sumi@gmail.com
